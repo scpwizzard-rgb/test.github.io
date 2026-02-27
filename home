@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+</body>
+</html>
+
+<h1>Welcome To Coguard Subpage</h1>
+<h2>-Webpage Is Fictional And Doesnt Collect Or Connect Data-</h2>
+<p>Welcome this is a WIP.</p>  
+
+<div class="panel">
+    <h2>Control Panel</h2>
+    <p>Status: Online</p>
+</div>
+
+<style>
+.panel {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+}
+</style>
+
+  <h1 id="title">System Status: Offline</h1>
+<button id="toggle">Toggle Status</button>
+
+  <style>
+button {
+    padding: 10px 20px;
+    background: #222;
+    color: white;
+    border: 2px solid #444;
+    cursor: pointer;
+}
+button:hover {
+    background: #333;
+}
+</style>
+
+  <script>
+document.getElementById("toggle").onclick = function() {
+    document.getElementById("title").innerText = "System Status: Online";
+};
+</script>
+
+  <button id="open">Open Panel</button>
+
+<div id="panel" style="display:none; margin-top:20px;">
+    <h2>Control Panel</h2>
+    <p>Welcome, Operator.</p>
+</div>
+
+  <script>
+document.getElementById("open").onclick = function() {
+    const panel = document.getElementById("panel");
+    panel.style.display = panel.style.display === "none" ? "block" : "none";
+};
+</script>
